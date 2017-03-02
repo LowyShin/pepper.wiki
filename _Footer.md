@@ -9,4 +9,6 @@ Other Languages
 * [한국어](https://github.com/LowyShin/pepper-ko/wiki)
 
 
-* [Contact Us](https://github.com/LowyShin/pepper/wiki/Contact-Us)
+* [[Contact Us]]
+
+Powered by [giip](https://github.com/LowyShin/giip/wiki).
